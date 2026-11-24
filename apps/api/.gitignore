@@ -25,3 +25,6 @@ logs/
 # Debug
 npm-debug.log*
 pnpm-debug.log*
+
+# Prisma
+src/generated/prisma
