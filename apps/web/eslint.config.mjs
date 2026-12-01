@@ -3,17 +3,17 @@ import withNuxt from './.nuxt/eslint.config.mjs'
 
 export default withNuxt()
   .prepend({
-    ignores: ['**/*.config.*']
+    ignores: []
   })
   .override('nuxt/vue/rules', {
     rules: {
       'vue/multi-word-component-names': 'off',
       'vue/max-attributes-per-line': ['warn', {
-        'singleline': {
-          'max': 3
+        singleline: {
+          max: 3
         },
-        'multiline': {
-          'max': 1
+        multiline: {
+          max: 1
         }
       }],
       'vue/html-self-closing': ['warn', {
@@ -29,12 +29,12 @@ export default withNuxt()
   })
   .override('nuxt/typescript/rules', {
     rules: {
-      '@typescript-eslint/no-unused-vars': ["warn", {
-        "args": "after-used",
-        "argsIgnorePattern": "^_",
-        "varsIgnorePattern": "^_",
-        "caughtErrors": "none",
-        "ignoreRestSiblings": true
+      '@typescript-eslint/no-unused-vars': ['warn', {
+        args: 'after-used',
+        argsIgnorePattern: '^_',
+        varsIgnorePattern: '^_',
+        caughtErrors: 'none',
+        ignoreRestSiblings: true
       }],
       '@typescript-eslint/no-explicit-any': 'off'
     }
@@ -60,7 +60,7 @@ export default withNuxt()
       ],
       '@stylistic/indent': ['error', 2],
       '@stylistic/array-bracket-newline': ['error', 'consistent'],
-      '@stylistic/max-len': ['error', { code: 200, ignoreRegExpLiterals: true, tabWidth: 2, ignorePattern: "d=\"[^\"]*\"" }],
+      '@stylistic/max-len': ['error', { code: 200, ignoreRegExpLiterals: true, tabWidth: 2, ignorePattern: 'd="[^"]*"' }],
       '@stylistic/key-spacing': 'error',
       '@stylistic/space-infix-ops': 'error',
       '@stylistic/dot-location': ['error', 'property'],
