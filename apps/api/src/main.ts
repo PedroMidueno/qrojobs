@@ -1,7 +1,7 @@
 import { NestFactory } from '@nestjs/core'
 import { NestNodeApplication, NodeAdapter } from '@nestjs/platform-node'
 import { AppModule } from './app.module.js'
-import { Logger } from '@nestjs/common'
+import { Logger, VersioningType } from '@nestjs/common'
 
 const PORT = process.env.PORT ?? 3000
 
@@ -14,6 +14,10 @@ async function bootstrap() {
   const logger = new Logger('Bootstrap')
 
   app.setGlobalPrefix('api')
+  app.enableVersioning({
+    type: VersioningType.URI,
+    defaultVersion: '1'
+  })
 
   app.enableShutdownHooks()
 
