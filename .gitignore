@@ -27,4 +27,3 @@ coverage
 
 # VS Code
 apps/*/.vscode
-*.code-workspace

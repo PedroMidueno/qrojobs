@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"name": "📁 QroJobs (Rot)",
+			"path": "."
+		},
+		{
+			"name": "⚙️ API (Backend)",
+			"path": "apps/api"
+		},
+		{
+			"name": "🌐 Web (Frontend)",
+			"path": "apps/web"
+		}
+	],
+	"settings": {
+		"files.exclude": {
+			"apps/api": true,
+			"apps/web": true
+		}
+	}
+}
