@@ -1,10 +1,6 @@
-<script setup lang="ts">
-const hola = 1
-</script>
-
 <template>
   <div>
     <NuxtRouteAnnouncer />
-    <NuxtWelcome />
+    <NuxtPage />
   </div>
 </template>
